@@ -101,3 +101,17 @@
 * завантаження початкових даних із REST API (`JSONPlaceholder`) через `useEffect` із підтримкою скасування запиту (`AbortController`) та станів `loading`, `error`, `success`;
 * обчислення видимого списку `visibleTodos` та лічильника `doneCount` як похідних даних (derived state);
 * автоматичне збереження та ліниве відновлення стану з `localStorage` за ключем `todos-lr10-9`.
+
+## Лабораторна робота № 11. Створення серверної частини на Node.js та Express
+
+- **Варіант:** № 9 (`portfolio-coffee`)
+- **Порт за замовчуванням:** `3009` (`process.env.PORT || 3009`)
+- **Колекція та маршрут:** `/api/drinks` (поля: `id`, `name`, `category`, `price` — додатне число)
+- **Формат логу:** Тип 1 (`<ISO-час> <метод> <URL>`)
+- **Статичні файли:** `lr11-server/public/` за адресою `/`
+
+### Запуск
+```bash
+cd lr11-server
+npm install
+npm run dev

@@ -1,0 +1,26 @@
+{
+  "name": "portfolio-coffee",
+  "version": "1.0.0",
+  "description": "Кав’ярня по сусідству, рецепти та історія кави.",
+  "main": "api.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Langosta125/portfolio-coffee.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Langosta125/portfolio-coffee/issues"
+  },
+  "homepage": "https://github.com/Langosta125/portfolio-coffee#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
